@@ -26,7 +26,7 @@ def parse_args(argv=None) -> argparse.Namespace:
 
     parser.add_argument('--do_train', action='store_true', default=True)
     parser.add_argument('--load_model', action='store_true', default=False)
-    parser.add_argument('--epochs', type=int, default=2)
+    parser.add_argument('--epochs', type=int, default=20)
     parser.add_argument('--learning_rate', type=float, default=1e-3)
     parser.add_argument('--batch_size', type=int, default=64)
 

@@ -23,7 +23,7 @@ def parse_args(argv=None):
 
     parser.add_argument('--do_train', action='store_true', default=True)
     parser.add_argument('--load_model', action='store_true', default=False)
-    parser.add_argument('--epochs', type=int, default=6)
+    parser.add_argument('--epochs', type=int, default=60)
     parser.add_argument('--learning_rate', type=float, default=3e-4)
     parser.add_argument('--batch_size', type=int, default=64)
 
