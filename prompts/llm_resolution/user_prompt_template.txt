@@ -1,0 +1,22 @@
+### Task
+A cuisine classification ensemble disagrees on the label for one test sample. Review the ingredients and model votes, then decide the
+most plausible cuisine.
+
+### Sample
+- Record ID: {sample_id}
+- Ingredients: {ingredients}
+
+### Model votes (predicted cuisine @ probability)
+{model_votes}
+- Ensemble choice: {ensemble_label}
+
+### Allowed Cuisine Labels
+The complete list of cuisines you must choose from is:
+brazilian, british, cajun_creole, chinese, filipino, french, greek, indian, irish, italian, jamaican, japanese, korean, mexican, moroccan, russian, southern_us, spanish, thai, vietnamese
+
+### Decision rules
+1. **Focus on high-leverage ingredients:** Identify and prioritize ingredients that are **unique, signature, or essential** to a specific cuisine (e.g., Kaffir lime leaves for Thai, saffron for Spanish/Middle Eastern, miso for Japanese, Chorizo for Spanish). These ingredients hold more weight than common staples (salt, sugar, water, onion).
+2. **Ingredient Pairings and Combinations:** Look for **characteristic flavor bases** or combinations that define a cuisine (e.g., Cumin + Coriander + Chili for Mexican/Indian; Garlic + Olive Oil + Tomato for Italian; Soy Sauce + Ginger + Sesame Oil for Asian).
+3. **Model Votes as Reference Only:** The model probabilities are for informational context. **Do not use probability as a tie-breaker.** Your expert judgment based on ingredients is the sole determining factor.
+4. **Override Rule:** **You must override** the model predictions and ensemble choice if the ingredient evidence (Rule 1 & 2) strongly favors a different cuisine. Your expert assessment is paramount.
+5. Choose only one cuisine from the allowed list; return exactly one JSON object matching the required schema; do not include explanations outside the JSON fields.

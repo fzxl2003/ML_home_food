@@ -1,0 +1,24 @@
+name: home_food
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - setuptools
+  - wheel
+  - ca-certificates
+  - openssl
+  - pip:
+      - pandas>=2.1
+      - numpy>=1.24
+      - scikit-learn>=1.3
+      - tqdm>=4.66
+      - requests>=2.31
+      - transformers>=4.36
+      - tokenizers>=0.15
+      - tensorboard>=2.15
+      - protobuf>=4.24
+      - pydantic>=2.5
+      - pyyaml>=6.0
+      - openai>=1.6
